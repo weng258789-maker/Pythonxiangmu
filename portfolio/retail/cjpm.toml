@@ -1,0 +1,5 @@
+[package]
+  name = "retail_analysis"
+  version = "1.0.0"
+  cjc-version = "1.0.0"
+  output-type = "executable"
